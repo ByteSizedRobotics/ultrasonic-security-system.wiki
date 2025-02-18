@@ -24,11 +24,11 @@ This project is an embedded security system using an **STM32F401RE** microcontro
 
 ## Documentation Overview
 
-- **[[Hardware|Hardware.md]]** - Details on sensors, actuators, and STM32 board.
-- **[[Software|Software.md]]** - Code structure, peripherals, libraries, and configuration.
-- **[Integration](Integration.md)** - How different components interact.
-- **[Debugging](Debugging.md)** - Common issues and troubleshooting.
+- **[Hardware](https://github.com/ByteSizedRobotics/ultrasonic-security-system/wiki/Hardware)** - Details on sensors, actuators, and STM32 board.
+- **[Software](https://github.com/ByteSizedRobotics/ultrasonic-security-system/wiki/Software)** - Code structure, peripherals, libraries, and configuration.
+- **[Integration](https://github.com/ByteSizedRobotics/ultrasonic-security-system/wiki/Integration)** - How different components interact.
+- **[Debugging](https://github.com/ByteSizedRobotics/ultrasonic-security-system/wiki/Debugging)** - Common issues and troubleshooting.
 
 ## Getting Started
 
-See the **[Getting Started Guide](Getting-Started.md)** for setup instructions.
+See the **[Getting Started Guide](https://github.com/ByteSizedRobotics/ultrasonic-security-system/wiki/Getting-Started)** for setup instructions.
