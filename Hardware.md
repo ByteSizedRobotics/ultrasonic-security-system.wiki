@@ -42,6 +42,16 @@ The HC-SR04 sensor has four pins. See details here: [HC-SR04 Tutorial](https://l
 - **Echo** - Echo pin for receiving ultrasonic waves. The duration of the pulse indicates the distance
 - **GND** - Ground
 
+### Working Principle
+
+The sensor sends a short ultrasonic pulse and then listens for the echo. The duration of the echo pulse is proportional to the distance between the sensor and the object. This sensor can measure distances from 2 cm to 400 cm with an accuracy of 3 mm.
+
+To use it, you need to send a 10μs pulse to the trigger pin, and then measure the duration of the pulse on the echo pin. The formula to calculate the distance is:
+
+```c
+Distance = (Duration of the pulse * Speed of sound in air) / 2
+```
+
 ## PIR Sensor
 
 ## 28BYJ-48 Stepper Motor
