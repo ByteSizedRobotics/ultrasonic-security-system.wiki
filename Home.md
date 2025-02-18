@@ -24,8 +24,8 @@ This project is an embedded security system using an **STM32F401RE** microcontro
 
 ## Documentation Overview
 
-- **[Hardware](Hardware.md)** - Details on sensors, actuators, and STM32 board.
-- **[Software](Software.md)** - Code structure, peripherals, libraries, and configuration.
+- **[[Hardware|Hardware.md]]** - Details on sensors, actuators, and STM32 board.
+- **[[Software|Software.md]]** - Code structure, peripherals, libraries, and configuration.
 - **[Integration](Integration.md)** - How different components interact.
 - **[Debugging](Debugging.md)** - Common issues and troubleshooting.
 
