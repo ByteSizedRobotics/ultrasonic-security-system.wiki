@@ -46,9 +46,15 @@ The timer interrupt is used to update the start and end times for the echo pulse
     - **Polarity**: Both Edges.
 - **Interrupt**: ON (input capture).
 
+## Interrupts
+
+### Timer 5 (TIM5) Interrupt (input capture)
+
+The TIM5 interrupt is used to capture the rising and falling edges of the echo pulse from the HC-SR04 Ultrasonic Sensor. The interrupt handler updates the start and end time variables for the echo pulse duration measurement.
+
 ## HC-SR04 Library (ultrasonic.h)
 
-The ultrasonic.h library provides functions to interface with the HC-SR04 Ultrasonic Sensor. It requires a one pulse mode timer to be set  for the trigger pulse generation and an input capture mode timer to measure the echo pulse duration.
+The ultrasonic.h library provides functions to interface with the HC-SR04 Ultrasonic Sensor. It requires a one pulse mode timer to be set  for the trigger pulse generation and an input capture mode timer to measure the echo pulse duration. It also requires the input capture interrupt to be set up correctly to capture the rising and falling edges of the echo pulse and set the start and end time variables.
 
 ### Functions
 
