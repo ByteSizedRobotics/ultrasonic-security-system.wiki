@@ -33,6 +33,18 @@ We can trigger this timer using `__HAL_TIM_ENABLE(&htim1)`.
     - **Mode**: PWM Mode 2.
     - **Pulse**: 1.
 
+
+#### Timer 4 (16-bit)
+
+The timer elapsed interrupt is used to move the stepper motor by one step.
+
+- **Purpose**: Used for controlling the 28BYJ-48 Stepper Motor. The interrupt calls the library function to move the stepper motor by one step.
+- **Mode**: Interrupt Mode.
+- **Prescaler**: 84 - 1.
+- **Period**: 10000 - 1.
+- **Clock Source**: Internal Clock (84 MHz).
+- **Interrupt**: ON (update).
+
 #### Timer 5 (32-bit)
 
 The timer interrupt is used to update the start and end times for the echo pulse duration measurement.
@@ -48,6 +60,10 @@ The timer interrupt is used to update the start and end times for the echo pulse
 
 ## Interrupts
 
+### Timer 4 (TIM4) Interrupt (time elapsed)
+
+The TIM4 interrupt is used to move the stepper motor by one step. The interrupt handler calls the stepper motor library function to move the motor by one step.
+
 ### Timer 5 (TIM5) Interrupt (input capture)
 
 The TIM5 interrupt is used to capture the rising and falling edges of the echo pulse from the HC-SR04 Ultrasonic Sensor. The interrupt handler updates the start and end time variables for the echo pulse duration measurement.
@@ -62,3 +78,7 @@ Check ultrasonic.h for the complete function definitions.
 
 - `ultrasonic_init` - Initializes the library by getting the timer handle, echo duration variable pointers, and the os thread flag.
 - `ultrasonic_get_distance` - Returns the distance measured by the sensor in centimeters. Will return -1 if out of range.
+
+## Stepper Motor Library (stepper.h)
+
+The stepper.h library provides functions to interface with the 28BYJ-48 Stepper Motor using the ULN2003 Stepper Driver. It requires a timer interrupt to be set up to move the stepper motor by one step at a time.

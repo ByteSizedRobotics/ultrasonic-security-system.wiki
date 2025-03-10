@@ -6,10 +6,10 @@ This section covers the hardware used in the Ultrasonic Security System.
 
 - **[STM32F401RE](#stm32f401re)**
 - **[HC-SR04 Ultrasonic Sensor](#hc-sr04-ultrasonic-sensor)**
-- **[PIR Sensor](#pir-sensor)**
 - **[28BYJ-48 Stepper Motor](#28byj-48-stepper-motor)**
 - **[ULN2003 Stepper Driver](#uln2003-stepper-driver)**
 - **[Power Supply](#power-supply)**
+- **[PIR Sensor](#pir-sensor)**
 
 ## STM32F401RE
 
@@ -52,10 +52,32 @@ To use it, you need to send a 10μs pulse to the trigger pin, and then measure t
 Distance = (Duration of the pulse * Speed of sound in air) / 2
 ```
 
-## PIR Sensor
-
 ## 28BYJ-48 Stepper Motor
+
+A stepper motor is an electromechanical device that converts electrical pulses into discrete mechanical movements. The **[28BYJ-48 Stepper Motor](https://components101.com/motors/28byj-48-stepper-motor)** is a popular stepper motor used in various projects. It is typically used with a driver board like the ULN2003 to control its movement. It typically draws about 240 mA of current and uses a signicant amount of power to operate and as such requires an external power supply.
+
+### Pins
+
+The 28BYJ-48 stepper motor has 5 pins. However they will be connected to the driver board. See details here: [28BYJ-48 Stepper Motor Tutorial](https://lastminuteengineers.com/28byj48-stepper-motor-arduino-tutorial/). As such, simply attach the pins to the driver board in the correct order.
+
+### Working Principle
+
+Stepper motors move in discrete steps, where each step corresponds to a fixed angle of rotation. In each step a different coil is energized, causing the motor to move. It has a step angle of 5.625°, which means it takes 64 steps to complete a full 360° rotation.
 
 ## ULN2003 Stepper Driver
 
+The **[ULN2003 Stepper Driver](https://components101.com/ics/uln2003-darlington-transistor-array)** is used to control the 28BYJ-48 stepper motor. It is a high-voltage, high-current Darlington transistor array that can be used to drive inductive loads such as relays, solenoids, and stepper motors. The ULN2003 is used to provide the necessary current and voltage to the stepper motor coils.
+
+### Pins
+
+The ULN2003 driver board has 5 pins for the stepper motor and 4 pins for the control signals, as well as 2 pins for power. See details here: [ULN2003 Stepper Driver Tutorial](https://lastminuteengineers.com/28byj48-stepper-motor-arduino-tutorial/).
+
+- **IN1, IN2, IN3, IN4** - Control pins for the stepper motor
+- **VCC** - Power supply (5V)
+- **GND** - Ground
+
 ## Power Supply
+
+The Ultrasonic Security System requires a power supply to provide the necessary voltage and current to the components. The power supply should be able to supply enough power for the stepper motor.
+
+## PIR Sensor
